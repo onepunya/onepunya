@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:ea580c,100:f59e0b&height=180&section=header&text=SISWANDA%20(%20onepunya%20)&fontSize=36&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Mobile-First%20Builder%20%7C%20API%20%26%20Bot%20Dev%20%7C%20Network%20%26%20Creative&descAlignY=58&descAlign=50" alt="Header Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/onepunya/onepunya/refs/heads/main/IMG-20261204-WA6006.jpg" width="100%" />
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=Building+APIs%2C+Bots+%26+Web+Apps+from+Android+%26+Termux;Shipping+Projects+to+Vercel+%26+Cloudflare;Exploring+Fiber+Optics%2C+Audio+Production+%26+Lore" alt="Typing SVG" />
